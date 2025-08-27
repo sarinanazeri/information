@@ -5,8 +5,8 @@ let age = 33;
 let shamsi = 1404 - age;
 let miladi = shamsi + 621;
 
-document.write(`<h2>his name is ${firstName}</h2>`);
-document.write(`<h2>his lastname is ${lastName}</h2>`);
-document.write(`<h2>he is  ${age}</h2>`);
-document.write(`<h4>age / shamsi : ${shamsi}</h4>`);
-document.write(`<h4>age /miladi :${miladi} </h4>`);
+document.write(`<h2 class="name">his name is ${firstName}</h2>`);
+document.write(`<h2 class="family">his lastname is ${lastName}</h2>`);
+document.write(`<h2 class="ages">he is  ${age}</h2>`);
+document.write(`<h4 class="sh">age / shamsi : ${shamsi}</h4>`);
+document.write(`<h4 class="m">age /miladi :${miladi} </h4>`);

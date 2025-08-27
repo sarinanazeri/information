@@ -1,4 +1,26 @@
-*{
-    margin: 0;
-    padding: 0;
+* {
+  margin: 0;
+  padding: 0;
+}
+.name,
+.family {
+  width: fit-content;
+  padding: 20px;
+  box-sizing: border-box;
+  border: 5px solid pink;
+  border-radius: 10px;
+  color: #443f3f;
+  margin-left: 10px;
+}
+.ages,
+.sh,
+.m {
+  width: fit-content;
+  padding: 5px 10px;
+  border: 3px solid purple;
+  border-radius: 10px;
+  box-sizing: border-box;
+  color: #443f3f;
+  margin-left: 10px;
+  background-color: rgb(222, 209, 205);
 }
